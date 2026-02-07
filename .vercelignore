@@ -1,0 +1,10 @@
+# Files and folders to ignore for Vercel deployment
+node_modules
+.next
+.git
+.github
+README.md
+*.log
+.DS_Store
+.env*
+!public/!cv_Les_Torgovets.pdf
